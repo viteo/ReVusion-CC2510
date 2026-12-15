@@ -1,0 +1,10 @@
+# Project-wide clangd configuration (complements compile_commands.json).
+# compile_commands.json supplies the exact flags for every .c file;
+# .clangd controls indexing, header fallback, and diagnostic behavior.
+
+Index:
+  Background: Build
+
+Diagnostics:
+  # Avoid false "unused include" warnings when headers declare SDCC ISRs or macros
+  UnusedIncludes: None

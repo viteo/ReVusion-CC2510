@@ -1,0 +1,4 @@
+# LF everywhere: SDCC, make and sh don't care for CRLF
+* text=auto eol=lf
+*.pdf binary
+*.png binary

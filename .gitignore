@@ -1,0 +1,15 @@
+# build output
+/build/
+
+# clangd artifacts
+/.cache/
+/compile_commands.json
+
+# Python
+__pycache__/
+*.pyc
+
+# img2payload.py outputs
+*.esl.png
+*.esl.bin
+*.esl.frames.txt
